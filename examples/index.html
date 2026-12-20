@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ubini-embed — démo</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; color: #111827; }
+  main { max-width: 640px; margin: 0 auto; display: grid; gap: 28px; }
+  h1 { font-size: 22px; margin: 0; }
+  h2 { font-size: 15px; margin: 0 0 10px; color: #374151; }
+  code { background: #f3f4f6; padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ubini-embed — démo</h1>
+
+  <section>
+    <h2>Bouton vote (français, couleur UBINI)</h2>
+    <div data-ubini-contest="miss-ete-2027"></div>
+  </section>
+
+  <section>
+    <h2>Bouton billet (anglais, couleur personnalisée)</h2>
+    <div data-ubini-event="nuit-aziza" data-ubini-lang="en" data-ubini-color="#0b5cad"></div>
+  </section>
+
+  <section>
+    <h2>Libellé personnalisé</h2>
+    <div data-ubini-contest="miss-ete-2027" data-ubini-label="Soutenir ma candidate"></div>
+  </section>
+
+  <section>
+    <h2>Classement (données fournies par l'intégrateur)</h2>
+    <div id="board"></div>
+  </section>
+
+  <p>En production, une seule ligne suffit :
+    <code>&lt;script src="https://cdn.jsdelivr.net/npm/ubini-embed" data-ubini-contest="miss-ete-2027"&gt;&lt;/script&gt;</code>
+  </p>
+</main>
+
+<script type="module">
+  import { initUbiniEmbed, createUbiniLeaderboard } from "../src/index.js";
+
+  initUbiniEmbed();
+
+  // UBINI has no public rankings API yet: the integrator supplies the data.
+  createUbiniLeaderboard({
+    contest: "miss-ete-2027",
+    target: "#board",
+    fetchRankings: async () => [
+      { name: "Awa Sossou", votes: 1284 },
+      { name: "Grâce Mensah", votes: 1102 },
+      { name: "Fatou Diallo", votes: 987 },
+    ],
+  });
+</script>
+</body>
+</html>
