@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 — 2026-12-20
+
+- Button labels shortened: "Voter" / "Vote", "Acheter un billet" / "Get tickets".
+- Powered-by line now reads "Propulsé par UBINI.CLICK" / "Powered by UBINI.CLICK".
+
 ## 0.1.0 — 2026-12-20
 
 First release.
