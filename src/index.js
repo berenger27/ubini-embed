@@ -11,7 +11,7 @@ const DEFAULT_COLOR = "#7a1220"; // UBINI wine red
 
 const LABELS = {
   fr: {
-    vote: "Voter sur UBINI",
+    vote: "Voter",
     ticket: "Acheter un billet",
     poweredBy: "Propulsé par UBINI",
     leaderboard: "Classement",
@@ -21,8 +21,8 @@ const LABELS = {
     error: "Classement indisponible pour le moment.",
   },
   en: {
-    vote: "Vote on UBINI",
-    ticket: "Buy a ticket",
+    vote: "Vote",
+    ticket: "Get tickets",
     poweredBy: "Powered by UBINI",
     leaderboard: "Leaderboard",
     votes: "votes",
