@@ -35,7 +35,7 @@ Le bouton s'insère exactement à l'endroit de la balise script. Vous pouvez aus
 | `data-ubini-target` | Sélecteur CSS de l'élément qui reçoit le bouton |
 | `data-ubini-base` | Base URL personnalisée. Défaut `https://ubini.click` — seulement si les routes UBINI évoluent un jour |
 
-Les boutons ouvrent UBINI dans un nouvel onglet (`rel="noopener noreferrer"`), avec `aria-label`, focus visible et mention discrète « Propulsé par UBINI ». Les styles sont isolés sous le préfixe `ubini-embed-` : rien ne fuit dans votre page.
+Les boutons ouvrent UBINI dans un nouvel onglet (`rel="noopener noreferrer"`), avec `aria-label`, focus visible et mention discrète « Propulsé par UBINI.CLICK ». Les styles sont isolés sous le préfixe `ubini-embed-` : rien ne fuit dans votre page.
 
 ## API JavaScript
 

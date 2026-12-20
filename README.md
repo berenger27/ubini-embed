@@ -35,7 +35,7 @@ The button is inserted right where the script tag sits. You can also put the att
 | `data-ubini-target` | CSS selector of the element that receives the button |
 | `data-ubini-base` | Base URL override. Default `https://ubini.click` — only needed if UBINI routes ever move |
 
-Buttons open UBINI in a new tab (`rel="noopener noreferrer"`), carry an `aria-label`, a visible focus ring, and a discreet "Powered by UBINI" link. Styles are isolated under the `ubini-embed-` prefix: nothing leaks into your page.
+Buttons open UBINI in a new tab (`rel="noopener noreferrer"`), carry an `aria-label`, a visible focus ring, and a discreet "Powered by UBINI.CLICK" link. Styles are isolated under the `ubini-embed-` prefix: nothing leaks into your page.
 
 ## JavaScript API
 
