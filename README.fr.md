@@ -27,7 +27,7 @@ Le bouton s'insère exactement à l'endroit de la balise script. Vous pouvez aus
 
 | Attribut | Rôle |
 |---|---|
-| `data-ubini-contest` | Slug du concours → bouton « Voter sur UBINI », lien `https://ubini.click/concours/<slug>` |
+| `data-ubini-contest` | Slug du concours → bouton « Voter », lien `https://ubini.click/concours/<slug>` |
 | `data-ubini-event` | Slug de l'événement → bouton « Acheter un billet », lien `https://ubini.click/event/<slug>` |
 | `data-ubini-lang` | `fr` (défaut) ou `en` |
 | `data-ubini-color` | Couleur du bouton, hex ou rgb(). Défaut rouge vin UBINI `#7a1220` |

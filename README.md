@@ -27,8 +27,8 @@ The button is inserted right where the script tag sits. You can also put the att
 
 | Attribute | Meaning |
 |---|---|
-| `data-ubini-contest` | Contest slug → "Vote on UBINI" button, links to `https://ubini.click/concours/<slug>` |
-| `data-ubini-event` | Event slug → "Buy a ticket" button, links to `https://ubini.click/event/<slug>` |
+| `data-ubini-contest` | Contest slug → "Vote" button, links to `https://ubini.click/concours/<slug>` |
+| `data-ubini-event` | Event slug → "Get tickets" button, links to `https://ubini.click/event/<slug>` |
 | `data-ubini-lang` | `fr` (default) or `en` |
 | `data-ubini-color` | Button color, hex or rgb(). Default UBINI wine red `#7a1220` |
 | `data-ubini-label` | Custom button text |
