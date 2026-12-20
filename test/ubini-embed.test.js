@@ -63,10 +63,10 @@ test("normalizeLang defaults to fr, accepts fr/en, rejects others", () => {
 });
 
 test("labels exist in French and English", () => {
-  assert.equal(LABELS.fr.vote, "Voter sur UBINI");
+  assert.equal(LABELS.fr.vote, "Voter");
   assert.equal(LABELS.fr.ticket, "Acheter un billet");
-  assert.equal(LABELS.en.vote, "Vote on UBINI");
-  assert.equal(LABELS.en.ticket, "Buy a ticket");
+  assert.equal(LABELS.en.vote, "Vote");
+  assert.equal(LABELS.en.ticket, "Get tickets");
   assert.match(LABELS.fr.poweredBy, /UBINI/);
   assert.match(LABELS.en.poweredBy, /UBINI/);
 });
