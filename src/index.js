@@ -13,7 +13,7 @@ const LABELS = {
   fr: {
     vote: "Voter",
     ticket: "Acheter un billet",
-    poweredBy: "Propulsé par UBINI",
+    poweredBy: "Propulsé par UBINI.CLICK",
     leaderboard: "Classement",
     votes: "votes",
     loading: "Chargement du classement…",
@@ -23,7 +23,7 @@ const LABELS = {
   en: {
     vote: "Vote",
     ticket: "Get tickets",
-    poweredBy: "Powered by UBINI",
+    poweredBy: "Powered by UBINI.CLICK",
     leaderboard: "Leaderboard",
     votes: "votes",
     loading: "Loading leaderboard…",
